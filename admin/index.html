@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex,nofollow,noarchive" />
+    <meta name="referrer" content="no-referrer" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; connect-src 'self' https://abdkqojsuehsbeykiuok.supabase.co; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'"
+    />
+    <title>WayV · Private workspace</title>
+    <link rel="icon" href="/favicon.svg" />
+    <link rel="stylesheet" href="/assets/fonts/inter.css" />
+    <link rel="stylesheet" href="/admin/desk.css" />
+    <script type="module" src="/admin/desk.js"></script>
+  </head>
+  <body>
+    <main id="gate">
+      <div class="art">
+        <img alt="WayV" class="logo" src="/assets/brand/wayv-wordmark.svg" />
+        <div>
+          <span class="kicker">WaveOS Aurora</span>
+          <h1>WayV<br />Workspace</h1>
+        </div>
+      </div>
+      <div class="panel">
+        <div id="entry">
+          <img class="mark" src="/assets/brand/wayv-mark-small.svg" alt="WayV" />
+          <h2>Sign in</h2>
+          <p>Private access for WayV.</p>
+          <a class="primary access" href="/account/sign-in/?next=legacy">Sign in with WayV ID</a>
+          <a class="access" href="/account/#security">Set up two-step verification</a>
+          <a class="access" href="/admin/id/">WayV ID administration</a>
+          <noscript>Enable JavaScript to sign in.</noscript>
+          <p role="alert" id="failure"></p>
+          <small><i data-icon="lock-keyhole"></i> Signed out after 30 minutes of inactivity</small>
+        </div>
+      </div>
+    </main>
+    <main id="desk" hidden>
+      <aside>
+        <div class="brand">
+          <img src="/assets/brand/wayv-wordmark.svg" class="logo" alt="WayV" /><span>Owner</span>
+        </div>
+        <nav aria-label="Workspace">
+          <button data-view="overview"><i data-icon="panels-top-left"></i>Overview</button>
+          <button data-view="reports"><i data-icon="clipboard-check"></i>Reports<b id="pending"></b></button>
+          <button data-view="requests">
+            <i data-icon="flask-conical"></i>Test requests<b id="open"></b>
+          </button>
+          <button data-view="directory"><i data-icon="cpu"></i>Hardware</button>
+          <button data-view="votes"><i data-icon="layout-grid"></i>App suggestions</button>
+        </nav>
+        <div class="account">
+          <a class="access" href="/admin/id/">WayV ID administration</a>
+          <a class="access" href="/account/#security">Account security</a>
+          <button id="theme"><i data-icon="moon"></i>Dark mode</button>
+          <button id="logout"><i data-icon="log-out"></i>Sign out</button>
+        </div>
+      </aside>
+      <section class="workspace">
+        <header>
+          <div>
+            <span class="kicker">wayvstore.com</span>
+            <h1 id="title">Overview</h1>
+          </div>
+          <div class="row">
+            <span id="sync"></span
+            ><button id="refresh" aria-label="Refresh" title="Refresh"><i data-icon="refresh-cw"></i></button>
+          </div>
+        </header>
+        <p id="notice" role="status"></p>
+        <section id="analytics">
+          <div id="metrics"></div>
+          <article>
+            <div class="split">
+              <h2>Page loads</h2>
+              <div id="range">
+                <button data-period="24">24h</button><button data-period="7">7d</button
+                ><button data-period="30">30d</button>
+              </div>
+            </div>
+            <div id="chart"></div>
+            <small>Eastern time · Repeat loads count again. Page totals start on December 21, 2026.</small>
+          </article>
+          <article><h2>Most requested hardware</h2><small>All test requests · Top 10</small><div id="requested"></div></article>
+          <div class="pair">
+            <article>
+              <h2>Top pages</h2>
+              <div id="pages"></div>
+            </article>
+            <article>
+              <h2>Campaigns</h2>
+              <small>Landing page loads · Last 30 days</small>
+              <div id="campaigns"></div>
+            </article>
+          </div>
+        </section>
+        <section id="records" hidden>
+          <p id="intro"></p>
+          <div class="toolbar">
+            <input type="search" id="search" aria-label="Search records" placeholder="Search" /><select
+              id="filter"
+              aria-label="Filter"
+            ></select>
+          </div>
+          <div class="split">
+            <p id="results" role="status"></p>
+            <a href="/compatibility/" target="_blank" rel="noopener" id="public">Public directory ↗</a>
+          </div>
+          <article id="list"></article>
+        </section>
+      </section>
+    </main>
+    <dialog id="detail" aria-labelledby="item">
+      <div class="split">
+        <span id="category" class="kicker"></span
+        ><button class="dismiss" aria-label="Close"><i data-icon="x"></i></button>
+      </div>
+      <h2 id="item"></h2>
+      <div id="body"></div>
+      <div id="actions"></div>
+      <p role="alert" id="feedback"></p>
+    </dialog>
+  </body>
+</html>

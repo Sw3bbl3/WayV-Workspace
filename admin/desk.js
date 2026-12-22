@@ -1,3 +1,4 @@
+import {supa,signOut,auth,check,base,api as account} from '/account/config.js'
 import { publishable } from '/campaign.js'
 
 const $ = (id) => document.getElementById(id)
@@ -55,7 +56,7 @@ const sources = {
   },
   votes: { table: 'app_votes', intro: 'Apps people have asked WayV to test on WaveOS Aurora.' },
 }
-const api = 'https://abdkqojsuehsbeykiuok.supabase.co'
+const api = base
 let session = null,
   expires = 0,
   lastInput = 0,
@@ -85,7 +86,6 @@ async function call(path, token, method = 'GET', body) {
   return response.status === 204 ? null : response.json()
 }
 const traffic = (token) => call('/rest/v1/rpc/owner_traffic', token, 'POST', {})
-const revoke = (token) => call('/auth/v1/logout?scope=local', token, 'POST').catch(() => {})
 function logout(note = 'Signed out.') {
   const old = session
   session = null
@@ -93,10 +93,14 @@ function logout(note = 'Signed out.') {
   db = {}
   stats = null
   first = false
+  $('desk').hidden = true
+  $('gate').hidden = false
+  $('failure').textContent = note
+  if (old) signOut().catch(() => sessionStorage.removeItem('wayv-id-v1'))
   for (const d of document.querySelectorAll('dialog')) d.close()
   for (const f of document.forms) f.reset()
   for (const id of [
-    'metrics',
+    'metrics','requested',
     'chart',
     'pages',
     'campaigns',
@@ -112,15 +116,9 @@ function logout(note = 'Signed out.') {
     'sync',
     'filter',
     'search',
-    'error',
   ])
-    $(id).replaceChildren()
+    $(id)?.replaceChildren()
   $('search').value = ''
-  $('desk').hidden = true
-  $('gate').hidden = false
-  $('failure').textContent = note
-  $('login').querySelector('button').disabled = false
-  if (old) revoke(old)
 }
 function valid() {
   if (session && (Date.now() >= expires || Date.now() - lastInput >= 1800000))
@@ -135,87 +133,9 @@ for (const name of ['pointerdown', 'keydown', 'scroll'])
     },
     { passive: true },
   )
-window.addEventListener('pagehide', () => logout(''))
+window.addEventListener('pagehide',()=>{$('desk').hidden=true});window.addEventListener('pageshow',e=>{if(e.persisted)location.reload()})
 setInterval(valid, 5000)
 $('logout').onclick = () => logout()
-$('login').onsubmit = async (e) => {
-  e.preventDefault()
-  const attempt = version
-  const submit = e.target.querySelector('button')
-  submit.disabled = true
-  $('failure').textContent = 'Signing in…'
-  let token
-  try {
-    const auth = await call('/auth/v1/token?grant_type=password', null, 'POST', {
-      email: $('email').value.trim(),
-      password: $('password').value,
-    })
-    token = auth.access_token
-    const totals = await traffic(token)
-    if (attempt !== version) return revoke(token)
-    if (!totals) throw { status: 403 }
-    session = token
-    lastInput = Date.now()
-    expires = lastInput + auth.expires_in * 1000 - 15000
-    first = !!auth.user.user_metadata?.needs_password_change
-    $('failure').textContent = ''
-    if (first) changePassword()
-    else enter(totals)
-  } catch (err) {
-    if (token) revoke(token)
-    $('failure').textContent =
-      err.status === 429
-        ? 'Too many attempts. Try again later.'
-        : [400, 401, 403].includes(err.status)
-          ? 'Sign-in failed. Check your email and password.'
-          : 'Unable to connect. Please try again.'
-  } finally {
-    $('password').value = ''
-    submit.disabled = false
-  }
-}
-function changePassword() {
-  $('reset').reset()
-  $('hint').textContent =
-    (first ? 'Replace your temporary password. ' : '') +
-    'Use at least 14 characters. Sign in again after saving.'
-  $('cancel').textContent = first ? 'Sign out' : 'Cancel'
-  $('error').textContent = ''
-  $('settings').showModal()
-}
-$('settings').oncancel = (e) => {
-  if (first) {
-    e.preventDefault()
-    logout()
-  }
-}
-$('cancel').onclick = () => (first ? logout() : $('settings').close())
-$('change').onclick = changePassword
-$('reset').onsubmit = async (e) => {
-  e.preventDefault()
-  if (!valid()) return
-  const password = $('new').value
-  if (password !== $('repeat').value) {
-    $('error').textContent = 'The passwords don’t match.'
-    return
-  }
-  const save = e.target.querySelector('.primary')
-  save.disabled = true
-  const token = session
-  try {
-    await call('/auth/v1/user', token, 'PUT', { password, data: { needs_password_change: false } })
-    if (session === token) logout('Password saved. Sign in with your new password.')
-  } catch (err) {
-    if (err.status === 401) logout('Sign in again to change your password.')
-    else
-      $('error').textContent =
-        err.status === 422
-          ? 'Use a different, stronger password.'
-          : 'Could not save. Check your connection and try again.'
-  } finally {
-    save.disabled = false
-  }
-}
 $('theme').onclick = () => {
   const dark = document.body.classList.toggle('dark')
   $('theme').lastChild.textContent = dark ? 'Light mode' : 'Dark mode'
@@ -228,12 +148,9 @@ function icons() {
     .forEach((i) => (i.style.maskImage = 'url(/assets/icons/' + i.dataset.icon + '.svg)'))
 }
 icons()
-if (window.self === window.top && window.isSecureContext) $('login').querySelector('button').disabled = false
-else document.body.replaceChildren('Open the secure dashboard in its own tab.')
-
 async function rows(key, token) {
   if (key === 'directory') {
-    const response = await fetch('https://wayvstore.com/compatibility/hardware.json', { cache: 'no-cache' })
+    const response = await fetch('/compatibility/hardware.json', { cache: 'no-cache' })
     if (!response.ok) throw Error()
     const data = await response.json()
     return [...data.devices, ...data.components]
@@ -418,6 +335,13 @@ function plot() {
   document
     .querySelectorAll('[data-period]')
     .forEach((b) => b.setAttribute('aria-pressed', Number(b.dataset.period) === period))
+  const counts=new Map()
+  for(const {model} of db.requests){
+    const key=model.trim().toUpperCase()
+    counts.set(key,(counts.get(key)||0)+1)
+  }
+  rank('requested',[...counts.entries()].sort((a,b)=>b[1]-a[1]).slice(0,10).map(([model,loads])=>({model,loads})),'model')
+  if(!counts.size)$('requested').replaceChildren(el('p','No hardware requests yet.'))
   rank('pages', rows, 'page')
   rank('campaigns', stats.campaigns, 'campaign')
 }
@@ -556,3 +480,29 @@ function show(x) {
   }
   $('detail').showModal()
 }
+
+async function openWorkspace(){
+ try{
+  const user=await auth()
+  if(!user)return
+  const login=check(await supa.auth.getSession()).session
+  const totals=await traffic(login.access_token)
+  if (!totals) {
+    const me = await account('me')
+    if (!me.profile || me.roles?.includes('owner')) {
+      $('failure').textContent = !me.profile
+        ? 'Finish setting up your WayV ID, then add an authenticator to open the workspace.'
+        : 'Set up an authenticator to open the owner workspace.'
+      const setup = document.querySelector('#entry a[href="/account/#security"]')
+      setup.textContent = !me.profile ? 'Finish setup' : 'Set up two-step verification'
+      setup.focus()
+    } else $('failure').textContent = 'An active WayV owner account is required.'
+    return
+  }
+  session=login.access_token
+  expires=login.expires_at*1000-15000
+  lastInput=Date.now()
+  enter(totals)
+ }catch{$('failure').textContent='Unable to load this workspace. Sign in again.'}
+}
+openWorkspace()

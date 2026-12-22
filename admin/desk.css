@@ -713,3 +713,8 @@ dialog .row {
     font-size: 25px;
   }
 }
+.access{display:block;padding:12px 10px;border-radius:12px;text-align:center}
+#entry a.primary{margin:24px 0 10px}
+.account a{color:#b8d6ff;text-align:left;font-size:13px}
+.access:hover{text-decoration:underline}
+@media(max-width:740px){.account a{display:none}}

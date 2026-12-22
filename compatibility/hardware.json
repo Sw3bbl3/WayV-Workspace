@@ -1,0 +1,990 @@
+{
+  "devices": [
+    {
+      "model": "ASUS Zenbook Duo UX8406CA",
+      "year": "2025",
+      "kind": "laptop",
+      "state": "tested",
+      "chip": "Core Ultra 9 285H · Intel Arc 140T (Arrow Lake-H) · 8086:7d51",
+      "display": "Two 14\" 2880×1800 OLED, 120 Hz",
+      "wifi": "Intel Wi-Fi 7 BE201 + Bluetooth · 8086:7740",
+      "storage": "NVMe behind Intel VMD",
+      "works": "Reached the desktop from USB and the internal SSD alongside Windows. Both screens, brightness, touch, battery, speakers, Bluetooth LE keyboard and trackpad worked. Wi-Fi scanning worked.",
+      "issues": "Joining Wi-Fi, Bluetooth Classic, sensor readings and sleep remain unconfirmed. The lower screen starts off. Speaker volume is capped. No Bluetooth audio or built-in microphone."
+    },
+    {
+      "model": "Dell Latitude 7370",
+      "year": "2016",
+      "kind": "laptop",
+      "state": "tested",
+      "chip": "Core m5-6Y54 · Intel HD 515 (Skylake)",
+      "display": "13.3\" 1920×1080",
+      "wifi": "Intel Wireless 8260",
+      "storage": "M.2 SATA or NVMe (none fitted in the test unit)",
+      "works": "Reached the desktop from USB. Display, battery, power button and basic touchpad input worked. Wi-Fi joined a WPA2 network.",
+      "issues": "Bluetooth and sleep remain unconfirmed. The test unit had no internal drive, so installation is untested. Experimental 3D rendering produced blank browser pages."
+    },
+    {
+      "model": "MacBook Pro 15\" with Touch Bar (MacBookPro13,3)",
+      "year": "2016",
+      "kind": "laptop",
+      "state": "partly",
+      "chip": "Core i7-6700HQ to i7-6920HQ · HD 530 (Skylake) (tested family) + Radeon Pro 450/455/460 (Polaris 11) (unconfirmed)",
+      "display": "15.4\" 2880×1800",
+      "wifi": "Broadcom BCM43602 (unconfirmed)",
+      "storage": "Apple NVMe (unconfirmed)",
+      "works": "WaveOS ran. Wi-Fi found networks and the built-in keyboard and trackpad responded.",
+      "issues": "Keyboard and trackpad input had bugs. Wi-Fi joining, audio and internal storage remain unconfirmed. The Touch Bar has no driver. Fn acts as Escape. One USB-C hub failed to detect the boot drive."
+    },
+    {
+      "model": "Valve Steam Deck (LCD)",
+      "year": "2022",
+      "kind": "handheld",
+      "state": "gaps",
+      "chip": "AMD custom APU (Zen 2, 4C/8T) · RDNA 2, 8 CU, Van Gogh (1002:163f) (unconfirmed)",
+      "display": "7\" 1280×800 60 Hz, mounted rotated",
+      "wifi": "Realtek RTL8822CE (Wi-Fi 5, BT 5.0) (no driver)",
+      "storage": "NVMe M.2 2230 (tested family); 64 GB model: eMMC on PCIe Gen 2 ×1 (unconfirmed)",
+      "works": "",
+      "issues": "Picture likely sideways. No Wi-Fi or Bluetooth. No internal sound. No gamepad driver for the built-in controls."
+    },
+    {
+      "model": "Valve Steam Deck OLED",
+      "year": "2023",
+      "kind": "handheld",
+      "state": "gaps",
+      "chip": "AMD custom APU (Zen 2, 6 nm) · RDNA 2, device 1002:1435 (firmware only)",
+      "display": "7.4\" 1280×800 HDR OLED, up to 90 Hz, mounted rotated",
+      "wifi": "Qualcomm QCA2066 (Wi-Fi 6E, BT 5.3) (no driver)",
+      "storage": "NVMe M.2 2230 (tested family)",
+      "works": "",
+      "issues": "Picture likely sideways. No Wi-Fi or Bluetooth. No internal sound. No gamepad driver for the built-in controls. No native display driver."
+    },
+    {
+      "model": "ASUS ROG Ally (RC71L)",
+      "year": "2023",
+      "kind": "handheld",
+      "state": "likely",
+      "chip": "Ryzen Z1 or Z1 Extreme · Radeon (Phoenix) (unconfirmed)",
+      "display": "7\" 1920×1080 120 Hz touch",
+      "wifi": "MediaTek MT7922 (Wi-Fi 6E) (no driver)",
+      "storage": "NVMe M.2 2230 (tested family)",
+      "works": "",
+      "issues": "No Wi-Fi or Bluetooth. Speakers (CS35L41 on I²C) (no driver). Touch screen on AMD I²C (unconfirmed)."
+    },
+    {
+      "model": "ASUS ROG Ally X",
+      "year": "2024",
+      "kind": "handheld",
+      "state": "likely",
+      "chip": "Ryzen Z1 Extreme · Radeon (Phoenix) (unconfirmed)",
+      "display": "7\" 1920×1080 120 Hz touch",
+      "wifi": "MediaTek MT7922 (Wi-Fi 6E) (no driver)",
+      "storage": "NVMe M.2 2280 (tested family)",
+      "works": "",
+      "issues": "No Wi-Fi or Bluetooth. Speakers (TI TAS2781) (no driver)."
+    },
+    {
+      "model": "ASUS ROG Xbox Ally X",
+      "year": "2025",
+      "kind": "handheld",
+      "state": "likely",
+      "chip": "Ryzen AI Z2 Extreme (Zen 5) · RDNA 3.5 (Strix Point class) (firmware only)",
+      "display": "7\" 1920×1080 120 Hz touch",
+      "wifi": "Wi-Fi 6E (chip not verified) (no driver)",
+      "storage": "NVMe M.2 2280 (tested family)",
+      "works": "",
+      "issues": "Firmware framebuffer only. No Wi-Fi. Speakers likely silent."
+    },
+    {
+      "model": "Lenovo Legion Go (8APU1)",
+      "year": "2023",
+      "kind": "handheld",
+      "state": "gaps",
+      "chip": "Ryzen Z1 Extreme · Radeon (Phoenix) (unconfirmed)",
+      "display": "8.8\" 2560×1600 144 Hz touch, mounted rotated",
+      "wifi": "AMD RZ616 (MediaTek MT7922) (no driver)",
+      "storage": "NVMe M.2 2242 (tested family)",
+      "works": "",
+      "issues": "Picture likely sideways. No Wi-Fi or Bluetooth."
+    },
+    {
+      "model": "Lenovo Legion Go S",
+      "year": "2025",
+      "kind": "handheld",
+      "state": "likely",
+      "chip": "Ryzen Z2 Go (Zen 3+, 4C) · Radeon 680M class (Rembrandt) (unconfirmed); SteamOS edition: Ryzen Z1",
+      "display": "8\" 1920×1200 120 Hz touch",
+      "wifi": "AMD RZ616 (MediaTek MT7922) (no driver)",
+      "storage": "NVMe M.2 (tested family)",
+      "works": "",
+      "issues": "No Wi-Fi or Bluetooth. GPU device id not verified against the table."
+    },
+    {
+      "model": "MSI Claw A1M",
+      "year": "2024",
+      "kind": "handheld",
+      "state": "likely",
+      "chip": "Core Ultra 5 135H or 7 155H · Intel Arc (Meteor Lake) (firmware only)",
+      "display": "7\" 1920×1080 120 Hz touch",
+      "wifi": "Intel Killer BE1750 (BE200-based, Wi-Fi 7) (no driver)",
+      "storage": "NVMe M.2 2230 (tested family)",
+      "works": "",
+      "issues": "Firmware framebuffer only. No Wi-Fi or Bluetooth."
+    },
+    {
+      "model": "MSI Claw 8 AI+ (A2VM)",
+      "year": "2025",
+      "kind": "handheld",
+      "state": "likely",
+      "chip": "Core Ultra 7 258V · Intel Arc 140V (Lunar Lake) (firmware only)",
+      "display": "8\" 1920×1200 120 Hz touch",
+      "wifi": "Intel BE201 (Lunar Lake; Killer BE1750 in some regions) (no driver)",
+      "storage": "NVMe M.2 2230 (tested family)",
+      "works": "",
+      "issues": "Firmware framebuffer only. No Wi-Fi (the BE201 driver binds only the Arrow Lake version)."
+    },
+    {
+      "model": "GPD Win 4 (2023)",
+      "year": "2023",
+      "kind": "handheld",
+      "state": "likely",
+      "chip": "Ryzen 5 7640U or 7 7840U · Radeon 760M/780M (Phoenix) (unconfirmed)",
+      "display": "6\" 1920×1080 touch",
+      "wifi": "Wi-Fi 6 or 6E (sources disagree; the 2022 model used Intel AX210) (no driver)",
+      "storage": "NVMe M.2 2280 (tested family)",
+      "works": "",
+      "issues": "No Wi-Fi. Panel orientation not verified."
+    },
+    {
+      "model": "AYANEO 2S",
+      "year": "2023",
+      "kind": "handheld",
+      "state": "likely",
+      "chip": "Ryzen 7 7840U · Radeon 780M (Phoenix) (unconfirmed)",
+      "display": "7\" 1920×1200 touch",
+      "wifi": "Wi-Fi 6E (chip not verified) (no driver)",
+      "storage": "NVMe (tested family)",
+      "works": "",
+      "issues": "No Wi-Fi. Panel orientation not verified."
+    },
+    {
+      "model": "Dell XPS 13 9360",
+      "year": "2016–2017",
+      "kind": "laptop",
+      "state": "likely",
+      "chip": "Core i3/i5/i7 7th gen (Kaby Lake) or i5-8250U / i7-8550U (Kaby Lake R) · HD/UHD 620 (unconfirmed)",
+      "display": "13.3\" 1920×1080 or 3200×1800 touch",
+      "wifi": "Killer 1535 (Qualcomm QCA6174) in most units; varies (no driver)",
+      "storage": "M.2 SATA or NVMe U/D",
+      "works": "",
+      "issues": "No Wi-Fi. Touchpad on I²C (unconfirmed)."
+    },
+    {
+      "model": "Dell XPS 13 9370",
+      "year": "2018",
+      "kind": "laptop",
+      "state": "likely",
+      "chip": "i5-8250U, i7-8550U or i7-8650U · UHD 620 (Kaby Lake R) (unconfirmed)",
+      "display": "13.3\" 1920×1080 or 3840×2160 touch",
+      "wifi": "Killer 1435 (Qualcomm QCA6174A), BT 4.1 (no driver)",
+      "storage": "NVMe (tested family)",
+      "works": "",
+      "issues": "No Wi-Fi or Bluetooth. Touchpad on I²C (unconfirmed)."
+    },
+    {
+      "model": "Dell XPS 13 9300",
+      "year": "2020",
+      "kind": "laptop",
+      "state": "likely",
+      "chip": "i3-1005G1, i5-1035G1 or i7-1065G7 · UHD or Iris Plus (Ice Lake) (unconfirmed)",
+      "display": "13.4\" 1920×1200 or 3840×2400 touch",
+      "wifi": "Killer AX1650s (Intel AX201-based) (no driver)",
+      "storage": "NVMe (tested family)",
+      "works": "",
+      "issues": "No Wi-Fi. Touchpad on I²C (unconfirmed)."
+    },
+    {
+      "model": "Dell XPS 13 9310",
+      "year": "2020",
+      "kind": "laptop",
+      "state": "likely",
+      "chip": "i5-1135G7, i7-1165G7 or i7-1185G7 · Iris Xe (Tiger Lake) (unconfirmed)",
+      "display": "13.4\" 1920×1200, 3840×2400 touch or 3456×2160 OLED",
+      "wifi": "Killer AX1650s (Intel AX201-based) (no driver)",
+      "storage": "NVMe, behind VMD when RST is on (unconfirmed)",
+      "works": "",
+      "issues": "No Wi-Fi. Touchpad on I²C (unconfirmed)."
+    },
+    {
+      "model": "Dell XPS 13 9340",
+      "year": "2024",
+      "kind": "laptop",
+      "state": "likely",
+      "chip": "Core Ultra 5 125H, 7 155H or 7 165H · Intel Arc (Meteor Lake) (firmware only)",
+      "display": "13.4\" 1920×1200, 2560×1600 touch or 2880×1800 OLED",
+      "wifi": "Intel BE200 / Killer BE1750 (Wi-Fi 7) (no driver)",
+      "storage": "NVMe (tested family)",
+      "works": "",
+      "issues": "Firmware framebuffer only. No Wi-Fi. Haptic touchpad on I²C (unconfirmed). Capacitive function keys unverified."
+    },
+    {
+      "model": "Lenovo ThinkPad X1 Carbon Gen 9",
+      "year": "2021",
+      "kind": "laptop",
+      "state": "likely",
+      "chip": "i5-1135G7 to i7-1185G7 · Iris Xe (Tiger Lake) (unconfirmed)",
+      "display": "14\" 1920×1200 or 3840×2400",
+      "wifi": "Intel AX201 (no driver)",
+      "storage": "NVMe (tested family)",
+      "works": "",
+      "issues": "No Wi-Fi. Touchpad on I²C (unconfirmed) (PS/2 fallback and TrackPoint (tested family))."
+    },
+    {
+      "model": "Lenovo ThinkPad X1 Carbon Gen 10 / Gen 11",
+      "year": "2022 / 2023",
+      "kind": "laptop",
+      "state": "likely",
+      "chip": "12th gen U/P (Alder Lake) or 13th gen U (Raptor Lake) · Iris Xe (unconfirmed)",
+      "display": "14\" 1920×1200, 2240×1400, 2880×1800 OLED or 3840×2400",
+      "wifi": "Intel AX211 (no driver)",
+      "storage": "NVMe (tested family)",
+      "works": "",
+      "issues": "No Wi-Fi. Touchpad on I²C (unconfirmed)."
+    },
+    {
+      "model": "Lenovo ThinkPad X1 Carbon Gen 12",
+      "year": "2024",
+      "kind": "laptop",
+      "state": "likely",
+      "chip": "Core Ultra 5/7 (Meteor Lake U and H) · Intel Graphics/Arc (firmware only)",
+      "display": "14\" 1920×1200 or 2880×1800 OLED",
+      "wifi": "Intel AX211 or BE200, varies (no driver)",
+      "storage": "NVMe (tested family)",
+      "works": "",
+      "issues": "Firmware framebuffer only. No Wi-Fi."
+    },
+    {
+      "model": "Lenovo ThinkPad X1 Carbon Gen 13 Aura Edition",
+      "year": "2024",
+      "kind": "laptop",
+      "state": "likely",
+      "chip": "Core Ultra 200V (Lunar Lake) · Arc 130V/140V (firmware only)",
+      "display": "14\" 1920×1200 or 2880×1800 OLED",
+      "wifi": "Intel BE201 (Lunar Lake) (no driver)",
+      "storage": "NVMe (tested family)",
+      "works": "",
+      "issues": "Firmware framebuffer only. No Wi-Fi."
+    },
+    {
+      "model": "Lenovo ThinkPad T480",
+      "year": "2018",
+      "kind": "laptop",
+      "state": "likely",
+      "chip": "i5-8250U to i7-8650U · UHD 620 (Kaby Lake R) (unconfirmed); optional GeForce MX150 (firmware only)",
+      "display": "14\" 1366×768 or 1920×1080",
+      "wifi": "Intel 8265 (no driver) (recognised, not started)",
+      "storage": "M.2 NVMe or SATA (proven / unconfirmed)",
+      "works": "",
+      "issues": "No Wi-Fi. Ethernet (Intel I219) (no driver)."
+    },
+    {
+      "model": "Lenovo ThinkPad T14 Gen 2 (Intel)",
+      "year": "2021",
+      "kind": "laptop",
+      "state": "likely",
+      "chip": "i5-1135G7 to i7-1185G7 · Iris Xe (Tiger Lake) (unconfirmed); optional GeForce MX450 (firmware only)",
+      "display": "14\" 1920×1080",
+      "wifi": "Intel AX201 or AX210 (no driver)",
+      "storage": "NVMe (tested family)",
+      "works": "",
+      "issues": "No Wi-Fi. Ethernet (Intel I219) (no driver)."
+    },
+    {
+      "model": "Lenovo ThinkPad T14 Gen 3 (AMD)",
+      "year": "2022",
+      "kind": "laptop",
+      "state": "likely",
+      "chip": "Ryzen 5 PRO 6650U or 7 PRO 6850U · Radeon 660M/680M (Rembrandt) (unconfirmed)",
+      "display": "14\" 1920×1200, 2240×1400 or 3840×2400",
+      "wifi": "AMD RZ616 (MediaTek MT7922) or Qualcomm NFA725A (no driver)",
+      "storage": "NVMe (tested family)",
+      "works": "",
+      "issues": "No Wi-Fi. Ethernet Realtek RTL8111 (unconfirmed). Touchpad on AMD I²C (unconfirmed)."
+    },
+    {
+      "model": "HP Spectre x360 14 (ea0000)",
+      "year": "2021",
+      "kind": "laptop",
+      "state": "likely",
+      "chip": "i5-1135G7 or i7-1165G7 · Iris Xe (Tiger Lake) (unconfirmed)",
+      "display": "13.5\" 3:2, 1920×1280 touch or 3000×2000 OLED",
+      "wifi": "Intel AX201 (no driver)",
+      "storage": "NVMe (tested family)",
+      "works": "",
+      "issues": "No Wi-Fi. Touchpad and touch screen on I²C (unconfirmed)."
+    },
+    {
+      "model": "HP EliteBook 840 G8",
+      "year": "2021",
+      "kind": "laptop",
+      "state": "likely",
+      "chip": "i5-1135G7 to i7-1185G7 · Iris Xe (Tiger Lake) (unconfirmed)",
+      "display": "14\" 1920×1080",
+      "wifi": "Intel AX201 (no driver)",
+      "storage": "NVMe (tested family)",
+      "works": "",
+      "issues": "No Wi-Fi. Ethernet (Intel I219-LM, where fitted) (no driver)."
+    },
+    {
+      "model": "ASUS Zenbook 14 OLED (UX3405MA)",
+      "year": "2024",
+      "kind": "laptop",
+      "state": "likely",
+      "chip": "Core Ultra 5 125H, 7 155H or 9 185H · Intel Arc (Meteor Lake) (firmware only)",
+      "display": "14\" 1920×1200 or 2880×1800 OLED 120 Hz",
+      "wifi": "Intel AX211 (no driver)",
+      "storage": "NVMe, possibly behind VMD (unconfirmed)",
+      "works": "",
+      "issues": "Firmware framebuffer only. No Wi-Fi."
+    },
+    {
+      "model": "ASUS Zenbook Duo (UX8406MA, 2024)",
+      "year": "2024",
+      "kind": "laptop",
+      "state": "likely",
+      "chip": "Core Ultra 5 125H, 7 155H or 9 185H · Intel Arc (Meteor Lake) (firmware only)",
+      "display": "Two 14\" OLED, 1920×1200 or 2880×1800, 120 Hz",
+      "wifi": "Intel AX211 (no driver)",
+      "storage": "NVMe, behind VMD (unconfirmed)",
+      "works": "",
+      "issues": "Firmware framebuffer (top panel only). No Wi-Fi. Speaker amplifiers not verified. This is the earlier Meteor Lake model."
+    },
+    {
+      "model": "LG gram 16 (16Z90Q)",
+      "year": "2022",
+      "kind": "laptop",
+      "state": "likely",
+      "chip": "i5-1240P or i7-1260P · Iris Xe (Alder Lake) (unconfirmed)",
+      "display": "16\" 2560×1600",
+      "wifi": "Intel AX211 (no driver)",
+      "storage": "NVMe (two slots) (tested family)",
+      "works": "",
+      "issues": "No Wi-Fi. Touchpad on I²C (unconfirmed)."
+    },
+    {
+      "model": "Samsung Galaxy Book3 Pro 14",
+      "year": "2023",
+      "kind": "laptop",
+      "state": "likely",
+      "chip": "i5-1340P or i7-1360P · Iris Xe (Raptor Lake) (unconfirmed)",
+      "display": "14\" 2880×1800 AMOLED 120 Hz",
+      "wifi": "Intel AX211 (no driver)",
+      "storage": "NVMe (tested family)",
+      "works": "",
+      "issues": "No Wi-Fi. Speakers likely silent due to missing ALC298 amplifier setup."
+    },
+    {
+      "model": "Acer Swift Go 14 (SFG14-71)",
+      "year": "2023",
+      "kind": "laptop",
+      "state": "likely",
+      "chip": "i5-13500H or i7-13700H · Iris Xe (Raptor Lake) (unconfirmed)",
+      "display": "14\" 2880×1800 OLED 90 Hz or 2240×1400",
+      "wifi": "Intel Wi-Fi 6E (AX211 class), varies (no driver)",
+      "storage": "NVMe (tested family)",
+      "works": "",
+      "issues": "No Wi-Fi. Touchpad on I²C (unconfirmed)."
+    },
+    {
+      "model": "Microsoft Surface Pro 4",
+      "year": "2015",
+      "kind": "laptop",
+      "state": "likely",
+      "chip": "Core m3-6Y30, i5-6300U or i7-6650U · HD 515/520 or Iris 540 (Skylake) (tested family)",
+      "display": "12.3\" 2736×1824 touch",
+      "wifi": "Marvell 88W8897 (no driver)",
+      "storage": "NVMe (tested family)",
+      "works": "",
+      "issues": "No Wi-Fi. Touch screen and pen (no driver). Needs the USB Type Cover or a USB keyboard."
+    },
+    {
+      "model": "Microsoft Surface Pro 7",
+      "year": "2019",
+      "kind": "laptop",
+      "state": "likely",
+      "chip": "i3-1005G1, i5-1035G4 or i7-1065G7 · Ice Lake graphics (unconfirmed)",
+      "display": "12.3\" 2736×1824 touch",
+      "wifi": "Intel AX201 (no driver)",
+      "storage": "NVMe (tested family)",
+      "works": "",
+      "issues": "No Wi-Fi. Touch screen (no driver). Battery reading likely (no driver)."
+    },
+    {
+      "model": "Microsoft Surface Laptop 4 (Intel)",
+      "year": "2021",
+      "kind": "laptop",
+      "state": "gaps",
+      "chip": "i5-1135G7 or i7-1185G7 · Iris Xe (Tiger Lake) (unconfirmed)",
+      "display": "13.5\" 2256×1504 or 15\" 2496×1664 touch",
+      "wifi": "Intel AX201 (no driver)",
+      "storage": "NVMe M.2 2230 (tested family)",
+      "works": "",
+      "issues": "Built-in keyboard, touchpad and battery go through the Surface Aggregator (no driver). Touch screen (no driver)."
+    },
+    {
+      "model": "Framework Laptop 13 (11th gen Intel)",
+      "year": "2021",
+      "kind": "laptop",
+      "state": "likely",
+      "chip": "i5-1135G7, i7-1165G7 or i7-1185G7 · Iris Xe (Tiger Lake) (unconfirmed)",
+      "display": "13.5\" 2256×1504",
+      "wifi": "Intel AX210 (no driver)",
+      "storage": "NVMe M.2 2280 (tested family)",
+      "works": "",
+      "issues": "No Wi-Fi. Touchpad on I²C (unconfirmed)."
+    },
+    {
+      "model": "Framework Laptop 13 (12th and 13th gen Intel)",
+      "year": "2022 / 2023",
+      "kind": "laptop",
+      "state": "likely",
+      "chip": "i5-1240P to i7-1280P, or i5-1340P to i7-1370P · Iris Xe (Alder/Raptor Lake) (unconfirmed)",
+      "display": "13.5\" 2256×1504",
+      "wifi": "Intel AX210 (no driver)",
+      "storage": "NVMe (tested family)",
+      "works": "",
+      "issues": "No Wi-Fi. Touchpad on I²C (unconfirmed)."
+    },
+    {
+      "model": "Framework Laptop 13 (Intel Core Ultra Series 1)",
+      "year": "2024",
+      "kind": "laptop",
+      "state": "likely",
+      "chip": "Core Ultra 5 125H, 7 155H or 7 165H · Intel Arc (Meteor Lake) (firmware only)",
+      "display": "13.5\" 2256×1504 or 2880×1920 120 Hz",
+      "wifi": "Intel AX210 (no driver)",
+      "storage": "NVMe (tested family)",
+      "works": "",
+      "issues": "Firmware framebuffer only. No Wi-Fi."
+    },
+    {
+      "model": "Framework Laptop 13 (AMD Ryzen 7040)",
+      "year": "2023",
+      "kind": "laptop",
+      "state": "likely",
+      "chip": "Ryzen 5 7640U or 7 7840U · Radeon 760M/780M (Phoenix) (unconfirmed)",
+      "display": "13.5\" 2256×1504 or 2880×1920 120 Hz",
+      "wifi": "AMD RZ616 (MediaTek MT7922) (no driver)",
+      "storage": "NVMe (tested family)",
+      "works": "",
+      "issues": "No Wi-Fi or Bluetooth. Touchpad on AMD I²C (unconfirmed)."
+    },
+    {
+      "model": "Framework Laptop 13 (AMD Ryzen AI 300)",
+      "year": "2025",
+      "kind": "laptop",
+      "state": "likely",
+      "chip": "Ryzen AI 5 340, AI 7 350 or AI 9 HX 370 · Radeon 840M–890M (Krackan/Strix Point) (firmware only)",
+      "display": "13.5\" 2256×1504 or 2880×1920 120 Hz",
+      "wifi": "AMD RZ717 (MediaTek MT7925, Wi-Fi 7) (no driver)",
+      "storage": "NVMe (tested family)",
+      "works": "",
+      "issues": "Firmware framebuffer only. No Wi-Fi."
+    },
+    {
+      "model": "Framework Laptop 16",
+      "year": "2024",
+      "kind": "laptop",
+      "state": "likely",
+      "chip": "Ryzen 7 7840HS or 9 7940HS · Radeon 780M (Phoenix) (unconfirmed); optional Radeon RX 7700S module (Navi 33) (unconfirmed)",
+      "display": "16\" 2560×1600 165 Hz",
+      "wifi": "AMD RZ616 (MediaTek MT7922) (no driver)",
+      "storage": "Two NVMe slots (2280 and 2230) (tested family)",
+      "works": "",
+      "issues": "No Wi-Fi or Bluetooth. Touchpad on AMD I²C (unconfirmed)."
+    },
+    {
+      "model": "ASUS ROG Zephyrus G14 (GA402X)",
+      "year": "2023",
+      "kind": "laptop",
+      "state": "likely",
+      "chip": "Ryzen 9 7940HS · Radeon 780M (Phoenix) (unconfirmed) + GeForce RTX 4050–4090 (firmware only)",
+      "display": "14\" 2560×1600 165 Hz",
+      "wifi": "MediaTek MT7922 (no driver)",
+      "storage": "NVMe (tested family)",
+      "works": "",
+      "issues": "No Wi-Fi or Bluetooth. Speaker amplifiers (I²C smart amplifiers, not verified) likely (no driver). Touchpad on AMD I²C (unconfirmed)."
+    },
+    {
+      "model": "Lenovo Legion 5 (15ARH7H)",
+      "year": "2022",
+      "kind": "laptop",
+      "state": "likely",
+      "chip": "Ryzen 5 6600H or 7 6800H · Radeon 660M/680M (Rembrandt) (unconfirmed) + GeForce RTX 30 series (firmware only)",
+      "display": "15.6\" 1920×1080 or 2560×1440, 165 Hz",
+      "wifi": "Wi-Fi 5 or 6/6E card, varies (no driver)",
+      "storage": "Two NVMe slots (tested family)",
+      "works": "",
+      "issues": "No Wi-Fi. Ethernet chip not verified."
+    },
+    {
+      "model": "Razer Blade 15",
+      "year": "2022",
+      "kind": "laptop",
+      "state": "likely",
+      "chip": "i7-12800H or i9-12900H · Iris Xe (Alder Lake) (unconfirmed) + GeForce RTX 3060–3080 Ti (firmware only)",
+      "display": "15.6\" 1920×1080 360 Hz, 2560×1440 240 Hz or 3840×2160 OLED",
+      "wifi": "Intel AX211 (no driver)",
+      "storage": "NVMe (tested family)",
+      "works": "",
+      "issues": "No Wi-Fi. Firmware framebuffer only when the panel is on the NVIDIA GPU."
+    },
+    {
+      "model": "Intel NUC 8 (NUC8i5BEH / i7BEH)",
+      "year": "2018",
+      "kind": "desktop",
+      "state": "likely",
+      "chip": "i5-8259U or i7-8559U · Iris Plus 655 (Coffee Lake) (unconfirmed)",
+      "display": "External (HDMI, USB-C DisplayPort)",
+      "wifi": "Intel Wireless-AC 9560 (no driver)",
+      "storage": "M.2 NVMe or SATA (proven / unconfirmed); 2.5\" SATA on H models (unconfirmed)",
+      "works": "",
+      "issues": "No Wi-Fi. Ethernet (Intel I219-V) (no driver), so use a USB Ethernet adapter."
+    },
+    {
+      "model": "Intel NUC 11 Pro (NUC11TNK)",
+      "year": "2021",
+      "kind": "desktop",
+      "state": "likely",
+      "chip": "i3-1115G4, i5-1135G7 or i7-1165G7 · Iris Xe (Tiger Lake) (unconfirmed)",
+      "display": "External",
+      "wifi": "Intel AX201 (no driver)",
+      "storage": "NVMe (tested family)",
+      "works": "",
+      "issues": "No Wi-Fi. Ethernet Intel I225 (unconfirmed)."
+    },
+    {
+      "model": "Intel / ASUS NUC 13 Pro (NUC13ANK)",
+      "year": "2023",
+      "kind": "desktop",
+      "state": "likely",
+      "chip": "i3-1315U, i5-1340P or i7-1360P · Iris Xe (Raptor Lake) (unconfirmed)",
+      "display": "External",
+      "wifi": "Intel AX211 (no driver)",
+      "storage": "NVMe (tested family)",
+      "works": "",
+      "issues": "No Wi-Fi. Ethernet Intel I226-V (unconfirmed)."
+    },
+    {
+      "model": "Beelink EQ12",
+      "year": "2023",
+      "kind": "desktop",
+      "state": "likely",
+      "chip": "Intel N100 · UHD Graphics (Alder Lake-N) (unconfirmed)",
+      "display": "External",
+      "wifi": "Intel AX101 (Wi-Fi 6) (no driver)",
+      "storage": "NVMe (tested family)",
+      "works": "",
+      "issues": "No Wi-Fi. Two Intel I225-V 2.5 GbE ports (unconfirmed)."
+    },
+    {
+      "model": "Minisforum UM790 Pro",
+      "year": "2023",
+      "kind": "desktop",
+      "state": "likely",
+      "chip": "Ryzen 9 7940HS · Radeon 780M (Phoenix) (unconfirmed)",
+      "display": "External",
+      "wifi": "Intel AX210 (Killer AX1675) (no driver)",
+      "storage": "Two NVMe slots (tested family)",
+      "works": "",
+      "issues": "No Wi-Fi. Ethernet Realtek RTL8125 2.5 GbE (unconfirmed)."
+    },
+    {
+      "model": "Dell OptiPlex 7050 (Micro, SFF, Tower)",
+      "year": "2017",
+      "kind": "desktop",
+      "state": "likely",
+      "chip": "i5-7500 or i7-7700 · HD 630 (Kaby Lake) (unconfirmed)",
+      "display": "External",
+      "wifi": "Optional card, varies (no driver)",
+      "storage": "SATA (AHCI, or RAID mode bound as AHCI) (unconfirmed); M.2 NVMe (tested family)",
+      "works": "",
+      "issues": "Ethernet (Intel I219-LM) (no driver), so use a PCIe or USB Ethernet adapter."
+    },
+    {
+      "model": "Desktop PC with an NVIDIA GeForce card",
+      "year": "",
+      "kind": "desktop",
+      "state": "likely",
+      "chip": "Any 64-bit Intel or AMD · GeForce GTX 900 series to RTX 50 series (firmware only)",
+      "display": "External",
+      "wifi": "Varies; usually (no driver)",
+      "storage": "NVMe (tested family); SATA (unconfirmed)",
+      "works": "",
+      "issues": "Firmware framebuffer only. Network depends on the board."
+    },
+    {
+      "model": "Desktop PC with an AMD Radeon card",
+      "year": "",
+      "kind": "desktop",
+      "state": "likely",
+      "chip": "Any 64-bit Intel or AMD · Radeon RX 400/500, Vega, RX 5000/6000/7000 (unconfirmed); RX 9000 (firmware only)",
+      "display": "External",
+      "wifi": "Varies; usually (no driver)",
+      "storage": "NVMe (tested family); SATA (unconfirmed)",
+      "works": "",
+      "issues": "Resolution changes only at the next start. Network depends on the board."
+    },
+    {
+      "model": "Desktop PC with an Intel Arc card",
+      "year": "",
+      "kind": "desktop",
+      "state": "likely",
+      "chip": "Any 64-bit Intel or AMD · Arc A-series or B-series (firmware only)",
+      "display": "External",
+      "wifi": "Varies; usually (no driver)",
+      "storage": "NVMe (tested family); SATA (unconfirmed)",
+      "works": "",
+      "issues": "Firmware framebuffer only. Network depends on the board."
+    },
+    {
+      "model": "MacBook Pro 13\" without Touch Bar (13,1 / 14,1)",
+      "year": "2016 / 2017",
+      "kind": "laptop",
+      "state": "gaps",
+      "chip": "i5/i7 Skylake (Iris 540) (tested family) or Kaby Lake (Iris Plus 640) (unconfirmed)",
+      "display": "13.3\" 2560×1600",
+      "wifi": "Broadcom BCM43602 (unconfirmed)",
+      "storage": "Apple NVMe (unconfirmed)",
+      "works": "",
+      "issues": "SPI keyboard and trackpad (unconfirmed). Wi-Fi join unproven. Speakers (no driver)."
+    },
+    {
+      "model": "MacBook Pro 13\" / 15\" with Touch Bar (13,2 / 14,2 / 14,3)",
+      "year": "2016 / 2017",
+      "kind": "laptop",
+      "state": "gaps",
+      "chip": "i5/i7 Skylake or Kaby Lake · Iris 550 / Iris Plus 650 (unconfirmed); 15\" 2017: HD 630 + Radeon Pro 555/560 (Polaris 21) (unconfirmed)",
+      "display": "13.3\" 2560×1600 or 15.4\" 2880×1800",
+      "wifi": "Broadcom BCM43602 (unconfirmed)",
+      "storage": "Apple NVMe (unconfirmed)",
+      "works": "",
+      "issues": "SPI keyboard and trackpad (unconfirmed). Wi-Fi join unproven. Speakers (no driver). Touch Bar has no driver. Fn acts as Escape on the 15-inch model only."
+    },
+    {
+      "model": "MacBook Pro 13\" / 15\" / 16\" with T2 (15,x and 16,x)",
+      "year": "2018–2020",
+      "kind": "laptop",
+      "state": "gaps",
+      "chip": "8th–10th gen Core i5/i7/i9 · Intel Iris Plus or UHD 630 (unconfirmed); 15\"/16\": Radeon Pro 555X–5600M (unconfirmed)",
+      "display": "13.3\" 2560×1600, 15.4\" 2880×1800 or 16\" 3072×1920",
+      "wifi": "Broadcom BCM4364 or BCM4377, varies (no driver)",
+      "storage": "SSD behind the T2 (no driver)",
+      "works": "",
+      "issues": "Built-in keyboard, trackpad, Touch Bar and sound go through the T2 (no driver): needs a USB keyboard and mouse. Internal SSD not visible. No Wi-Fi."
+    },
+    {
+      "model": "MacBook Air with T2 (8,1 / 8,2)",
+      "year": "2018–2019",
+      "kind": "laptop",
+      "state": "gaps",
+      "chip": "Core i5-8210Y · UHD 617 (Amber Lake) (unconfirmed)",
+      "display": "13.3\" 2560×1600",
+      "wifi": "Broadcom, varies (no driver)",
+      "storage": "SSD behind the T2 (no driver)",
+      "works": "",
+      "issues": "Built-in keyboard, trackpad, audio and SSD are behind the Apple T2 chip. No drivers for these devices or Wi-Fi. USB input needed."
+    },
+    {
+      "model": "MacBook Air (Intel, 9,1)",
+      "year": "2020",
+      "kind": "laptop",
+      "state": "gaps",
+      "chip": "i3-1000NG4, i5-1030NG7 or i7-1060NG7 · Iris Plus (Ice Lake) (unconfirmed)",
+      "display": "13.3\" 2560×1600",
+      "wifi": "Broadcom BCM4377 (no driver)",
+      "storage": "SSD behind the T2 (no driver)",
+      "works": "",
+      "issues": "Built-in keyboard, trackpad, audio and SSD are behind the Apple T2 chip. No drivers for these devices or Wi-Fi. USB input needed."
+    },
+    {
+      "model": "Apple silicon Macs (M1 and later)",
+      "kind": "other",
+      "state": "unsupported",
+      "issues": "Apple silicon MacBook Air, MacBook Pro, Mac mini, iMac, Mac Studio and Mac Pro use a different boot system. WaveOS requires x86-64 UEFI."
+    },
+    {
+      "model": "Snapdragon X laptops",
+      "kind": "laptop",
+      "state": "unsupported",
+      "issues": "No drivers for Qualcomm Arm hardware, including Surface Laptop 7, Surface Pro 11, Dell XPS 13 9345 and Lenovo Yoga Slim 7x."
+    },
+    {
+      "model": "Raspberry Pi and other Arm boards",
+      "kind": "other",
+      "state": "unsupported",
+      "issues": "The required firmware and hardware drivers are missing."
+    },
+    {
+      "model": "Chromebooks with original firmware",
+      "kind": "laptop",
+      "state": "unsupported",
+      "issues": "The original ChromeOS firmware does not load the WaveOS UEFI bootloader."
+    },
+    {
+      "model": "Arm handhelds",
+      "kind": "handheld",
+      "state": "unsupported",
+      "issues": "Retroid Pocket, AYN Odin and Nintendo Switch lack a supported processor and boot path."
+    },
+    {
+      "model": "Mobile phones and tablets",
+      "kind": "other",
+      "state": "unsupported",
+      "issues": "iPhone, iPad and Android devices lack the required processor or boot path."
+    },
+    {
+      "model": "32-bit UEFI PCs",
+      "kind": "other",
+      "state": "unsupported",
+      "issues": "Early Intel Atom tablets and some 2-in-1s such as ASUS Transformer Book T100 have 32-bit firmware. WaveOS needs 64-bit UEFI."
+    },
+    {
+      "model": "Legacy BIOS PCs",
+      "kind": "other",
+      "state": "unsupported",
+      "issues": "A legacy BIOS or CSM-only computer cannot start WaveOS. It needs 64-bit UEFI."
+    }
+  ],
+  "components": [
+    {
+      "kind": "graphics",
+      "model": "Intel HD 515 · Skylake",
+      "state": "tested",
+      "issues": "Native display output ran on the Latitude 7370. Apps use software rendering."
+    },
+    {
+      "kind": "graphics",
+      "model": "Intel Arc 140T · Arrow Lake-H",
+      "state": "tested",
+      "issues": "8086:7d51 drove the Zenbook Duo UX8406CA panels with brightness control."
+    },
+    {
+      "kind": "graphics",
+      "model": "Intel integrated graphics · 7th–13th gen",
+      "state": "unknown",
+      "issues": "Driver coverage includes Kaby Lake, Coffee Lake, Comet Lake, Apollo Lake, Gemini Lake, Ice Lake, Jasper Lake, Elkhart Lake, Tiger Lake, Rocket Lake, Alder Lake, N100, N200 and Raptor Lake. Untested on these generations."
+    },
+    {
+      "kind": "graphics",
+      "model": "Intel Meteor Lake and other Arrow Lake GPUs",
+      "state": "fallback",
+      "issues": "The firmware provides the picture by default. Native output remains unconfirmed."
+    },
+    {
+      "kind": "graphics",
+      "model": "Intel Lunar Lake, Panther Lake, Broadwell and discrete Arc",
+      "state": "fallback",
+      "issues": "These chips and earlier pre-Skylake generations use the display mode set at startup."
+    },
+    {
+      "kind": "graphics",
+      "model": "AMD Radeon · Ryzen, Vega, RDNA",
+      "state": "unknown",
+      "issues": "Untested driver for Ryzen 2000–8000, Ryzen 7000/9000 desktop, Steam Deck LCD Van Gogh, RX 400/500, Vega and RX 5000/6000/7000. Resolution stays at the boot setting."
+    },
+    {
+      "kind": "graphics",
+      "model": "AMD Radeon · Ryzen AI 300, Z2 Extreme and RX 9000",
+      "state": "fallback",
+      "issues": "Strix Point, Krackan Point, Steam Deck OLED and older GCN 1–3 cards also rely on firmware output."
+    },
+    {
+      "kind": "graphics",
+      "model": "NVIDIA GeForce GTX and RTX",
+      "state": "fallback",
+      "issues": "No native display driver. On dual-GPU laptops, check which GPU drives the panel. Brightness control is unavailable with firmware output."
+    },
+    {
+      "kind": "network",
+      "model": "Intel Wireless 8260",
+      "state": "tested",
+      "issues": "Joined a WPA2 hotspot on the Dell Latitude 7370."
+    },
+    {
+      "kind": "network",
+      "model": "Intel Wi-Fi 7 BE201 · Arrow Lake",
+      "state": "partly",
+      "issues": "Scanning worked on 8086:7740. Joining a network is unconfirmed. Other versions of BE201 are unsupported."
+    },
+    {
+      "kind": "network",
+      "model": "Broadcom BCM43602",
+      "state": "partly",
+      "issues": "Network scanning worked on MacBookPro13,3. Joining remains unconfirmed."
+    },
+    {
+      "kind": "network",
+      "model": "Intel AX and other wireless chips",
+      "state": "unsupported",
+      "issues": "7265, 8265, 9260, 9560, AX200, AX201, AX210, AX211, AX101 and BE200 are identified but do not start."
+    },
+    {
+      "kind": "network",
+      "model": "MediaTek, Realtek, Qualcomm and other Broadcom Wi-Fi",
+      "state": "unsupported",
+      "issues": "No wireless drivers for these families, including Killer 1435 and 1535. A USB Ethernet adapter may help."
+    },
+    {
+      "kind": "network",
+      "model": "Intel I225 / I226 and Realtek RTL8111 / 8168 / 8125",
+      "state": "unknown",
+      "issues": "Wired Ethernet drivers exist. Hardware validation is pending."
+    },
+    {
+      "kind": "network",
+      "model": "Intel I219 and Killer / Qualcomm E2x00",
+      "state": "unsupported",
+      "issues": "No driver for these wired Ethernet controllers."
+    },
+    {
+      "kind": "network",
+      "model": "Bluetooth LE input",
+      "state": "partly",
+      "issues": "Keyboard and trackpad worked on the Zenbook Duo. Intel 8260 and Arrow Lake BE201 require firmware. Bluetooth Classic is unconfirmed and Bluetooth audio is unavailable."
+    },
+    {
+      "kind": "drives",
+      "model": "NVMe and Intel VMD",
+      "state": "tested",
+      "issues": "An SSD behind Intel VMD worked on Arrow Lake. Other VMD generations and Apple NVMe are unconfirmed."
+    },
+    {
+      "kind": "drives",
+      "model": "SATA AHCI and Intel RST",
+      "state": "unknown",
+      "issues": "AHCI is unconfirmed on physical disks. Older RST RAID remapping may hide an NVMe SSD. Changing storage mode can prevent Windows from starting."
+    },
+    {
+      "kind": "drives",
+      "model": "SDHCI card readers",
+      "state": "unknown",
+      "issues": "SD host controllers have an unconfirmed driver. USB card readers use the USB storage driver."
+    },
+    {
+      "kind": "drives",
+      "model": "Realtek and Alcor PCIe card readers",
+      "state": "unsupported",
+      "issues": "No driver for internal readers using these controllers."
+    },
+    {
+      "kind": "input",
+      "model": "USB and PS/2 keyboards and pointing devices",
+      "state": "tested",
+      "issues": "Basic keyboard and mouse input works. Some touchpads fall back to pointer-only mode."
+    },
+    {
+      "kind": "input",
+      "model": "I²C HID touch screens and touchpads",
+      "state": "partly",
+      "issues": "Touch worked on the Zenbook Duo. Touchpads on Intel and AMD I²C controllers remain unconfirmed."
+    },
+    {
+      "kind": "input",
+      "model": "Apple SPI keyboard and trackpad",
+      "state": "partly",
+      "issues": "Input responded with bugs on the 2016 MacBookPro13,3. Other 2016–2017 models are unconfirmed."
+    },
+    {
+      "kind": "input",
+      "model": "Apple T2 and Microsoft Surface Aggregator",
+      "state": "unsupported",
+      "issues": "Built-in keyboards and trackpads behind these controllers need missing drivers. USB input is an alternative."
+    },
+    {
+      "kind": "audio",
+      "model": "Intel and AMD HD Audio",
+      "state": "tested",
+      "issues": "Codec output has worked on hardware. Built-in speakers may require separate amplifier support."
+    },
+    {
+      "kind": "audio",
+      "model": "Cirrus CS35L41 over SPI",
+      "state": "partly",
+      "issues": "Zenbook Duo speakers worked at capped volume. Other systems are unconfirmed."
+    },
+    {
+      "kind": "audio",
+      "model": "I²C amplifiers and DSP-only audio",
+      "state": "unsupported",
+      "issues": "No driver for Cirrus CS35L41 on I²C, TI TAS2781, Maxim MAX98390 or AMD ACP-only audio. Headphones may still work."
+    },
+    {
+      "kind": "audio",
+      "model": "Microphones and digital display audio",
+      "state": "unsupported",
+      "issues": "Built-in microphones and HDMI or DisplayPort audio output are unavailable."
+    },
+    {
+      "kind": "input",
+      "model": "Webcams and fingerprint readers",
+      "state": "unsupported",
+      "issues": "Camera and biometric input are unavailable."
+    },
+    {
+      "kind": "input",
+      "model": "Thunderbolt and USB4",
+      "state": "unsupported",
+      "issues": "Only ordinary USB functionality is available."
+    },
+    {
+      "kind": "network",
+      "model": "Intel 82540EM, 82545, 82546, 82574L and 82576",
+      "state": "unknown",
+      "issues": "Wired Ethernet coverage includes e1000, e1000e and igb. Physical tests are pending."
+    },
+    {
+      "kind": "network",
+      "model": "Intel 82580, I350, I210 and I211",
+      "state": "unknown",
+      "issues": "PCI Ethernet driver available. Physical tests are pending."
+    },
+    {
+      "kind": "network",
+      "model": "Realtek RTL8139, RTL8411, RTL8169 and RTL8110",
+      "state": "unknown",
+      "issues": "PCI Ethernet driver available. Physical tests are pending."
+    },
+    {
+      "kind": "network",
+      "model": "USB Ethernet and Android tethering",
+      "state": "unknown",
+      "issues": "CDC-ECM, CDC-NCM, CDC-EEM and RNDIS support includes some USB-C docks. Check the adapter’s protocol."
+    },
+    {
+      "kind": "network",
+      "model": "Realtek RTL8152, RTL8153, RTL8155 and RTL8156",
+      "state": "unknown",
+      "issues": "USB Ethernet requires the adapter’s CDC mode. No vendor-mode driver."
+    },
+    {
+      "kind": "network",
+      "model": "ASIX AX88772, AX88772A/B, AX88179 and AX88178A",
+      "state": "unknown",
+      "issues": "USB Ethernet support includes Apple USB Ethernet Adapter, D-Link DUB-E100 and DUB-1312. Physical tests are pending."
+    },
+    {
+      "kind": "network",
+      "model": "iPhone USB tethering",
+      "state": "unsupported",
+      "issues": "Apple USB tethering requires additional driver support."
+    },
+    {
+      "kind": "network",
+      "model": "SMSC / Microchip LAN9500, LAN9512, LAN9514, LAN7800 and LAN7850",
+      "state": "unsupported",
+      "issues": "No USB Ethernet driver for these chipsets."
+    }
+  ]
+}
