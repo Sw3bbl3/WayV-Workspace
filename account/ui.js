@@ -249,9 +249,8 @@ function publicProfile(info) {
     'narrow',
     card(
       h('span', 'meta', t('Public profile', 'Profil public')),
-      h('h1', '', info.display_name || info.username || publicId),
-      info.username && text('@' + info.username),
-      note(publicId),
+      h('h1', '', info.username || publicId),
+      info.username && note(publicId),
       info.founder_number &&
         h('span', 'badge', t('Founding Member', 'Membre fondateur') + ' № ' + info.founder_number),
     ),

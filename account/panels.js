@@ -33,7 +33,7 @@ export function picture(profile) {
   const portrait = h(
     'div',
     'portrait',
-    (profile.display_name || profile.username || 'W').slice(0, 1).toUpperCase(),
+    (profile.username || 'W').slice(0, 1).toUpperCase(),
   )
   portrait.setAttribute('aria-hidden', 'true')
   if (profile.avatar_path) {
@@ -113,10 +113,10 @@ export function overview({ me, catalog, update }) {
       picture(p),
       flow(
         meta('WayV ID'),
-        h('h1', '', p.display_name || p.username || p.public_id),
+        h('h1', '', p.username || p.public_id),
         note(me.email),
         actions(
-          p.display_name || p.username ? meta(p.public_id) : false,
+          p.username ? meta(p.public_id) : false,
           me.founder && founderLine(me.founder),
         ),
       ),
@@ -188,17 +188,12 @@ export function profile({ me, update }) {
     h(
       'div',
       'grid',
-      field('display_name', t('Display name', 'Nom affiché'), p.display_name, {
+      field('username', t('Username', 'Nom d’utilisateur'), p.username, {
         maxLength: 80,
         autocomplete: 'nickname',
-      }),
-      field('username', t('Username', 'Nom d’utilisateur'), p.username, {
-        minLength: 3,
-        maxLength: 32,
-        pattern: '[A-Za-z0-9_]{3,32}',
         help: t(
-          '3–32 letters, digits or underscores.',
-          'De 3 à 32 lettres, chiffres ou traits de soulignement.',
+          'This is the name people see on your profile. Spaces and accents are welcome.',
+          'Ce nom apparaît sur votre profil. Les espaces et les accents sont acceptés.',
         ),
       }),
       field('country', t('Country or region', 'Pays ou région'), p.country, {
@@ -212,8 +207,8 @@ export function profile({ me, update }) {
     field('visibility', t('Profile visibility', 'Visibilité du profil'), p.visibility, {
       choices: { private: t('Private', 'Privé'), public: t('Public', 'Public') },
       help: t(
-        'A public link shares your display name and username. Your email and devices stay private.',
-        'Un lien public partage votre nom affiché et votre nom d’utilisateur. Votre courriel et vos appareils restent privés.',
+        'A public link shares your username and WayV ID. Your email and devices stay private.',
+        'Un lien public partage votre nom d’utilisateur et votre identifiant WayV. Votre courriel et vos appareils restent privés.',
       ),
     }),
     me.founder &&

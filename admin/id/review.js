@@ -60,7 +60,7 @@ const developerKeys = [
   'sdk_access',
   'created_at',
 ]
-const person = (x) => x.display_name || x.public_id || x.email
+const person = (x) => x.username || x.public_id || x.email
 const recipient = (x) => x.email || t('Shareable link', 'Lien partageable')
 const product = (x) => [x.product, x.version, x.build].join(' · ')
 const titleOf = (ctx, x) => ctx.program(x.program_id)
@@ -297,7 +297,6 @@ async function user(ctx, x) {
       fieldsOf(profile, [
         'public_id',
         'status',
-        'display_name',
         'username',
         'language',
         'country',

@@ -100,7 +100,6 @@ const dictionary = {
   beta: ['Beta', 'Bêta'],
   rc: ['Release candidate', 'Version candidate'],
   stable: ['Stable', 'Stable'],
-  display_name: ['Display name', 'Nom affiché'],
   language: ['Language', 'Langue'],
   visibility: ['Visibility', 'Visibilité'],
   public: ['Public', 'Public'],
